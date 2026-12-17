@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Ananya Gourishetty | Computer Science × Quantitative Finance</title>
+    <meta name="description" content="Personal portfolio of Ananya Gourishetty - Computer Science undergraduate exploring quantitative finance, financial risk analytics, data science, and machine learning.">
+    <meta name="author" content="Ananya Gourishetty">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ananya Gourishetty | Computer Science × Quantitative Finance">
+    <meta property="og:description" content="Portfolio of Ananya Gourishetty: CS undergraduate specializing in Quantitative Finance, Portfolio Risk Management, and Data Science.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/profile.jpg">
+
+    <!-- Custom Favicon (Inline Data URI - 100% S3 Compatible) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080c14'/%3E%3Ctext x='50%25' y='68%25' font-size='52' font-family='monospace' font-weight='bold' fill='%2338bdf8' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E">
+
+    <!-- Fonts: Inter & Outfit & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Top Navigation Bar -->
+    <header class="site-header" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand" aria-label="Ananya Gourishetty Home">
+                <span class="brand-monogram">AG</span>
+                <span class="brand-text">Ananya <span class="brand-accent">Gourishetty</span></span>
+            </a>
+
+            <!-- Desktop Nav Menu -->
+            <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#focus" class="nav-link">Focus</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#research" class="nav-link">Research</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#development" class="nav-link">Bootcamp</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#leadership" class="nav-link">Leadership</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Nav Actions: Resume & Mobile Toggle -->
+            <div class="nav-actions">
+                <a href="assets/Ananya_Gourishetty_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm nav-resume-btn" id="navResumeBtn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <span>Resume</span>
+                </a>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+                    <span class="hamburger-box">
+                        <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ============================================================
+             SECTION 1: HERO
+        ============================================================ -->
+        <section class="hero-section" id="hero">
+            <!-- Animated Background Canvas for Financial & Data Points -->
+            <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-pulse"></span>
+                        <span class="badge-text">COMPUTER SCIENCE &times; QUANTITATIVE FINANCE</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        ANANYA <span class="gradient-text">GOURISHETTY</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        A Computer Science undergraduate exploring quantitative finance, financial risk analytics, data science, and machine learning.
+                    </p>
+
+                    <!-- Key Highlighting Tags -->
+                    <div class="hero-tags">
+                        <span class="tag-pill">
+                            <svg class="tag-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                            VIT-AP University &bull; B.Tech CSE (CGPA: 8.59)
+                        </span>
+                        <span class="tag-pill">
+                            <svg class="tag-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                            Portfolio Risk &amp; Volatility Modeling
+                        </span>
+                        <span class="tag-pill">
+                            <svg class="tag-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            Available for Summer 2026 Internships
+                        </span>
+                    </div>
+
+                    <!-- Call To Action Buttons -->
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore My Work</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                        <a href="assets/Ananya_Gourishetty_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary hero-resume-btn" id="heroResumeBtn">
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            <span>View Resume</span>
+                        </a>
+                        <a href="#contact" class="btn btn-tertiary">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+
+                    <!-- Hero Social Links Bar (Populated and toggleable by script.js) -->
+                    <div class="hero-social-links" id="heroSocialLinks" aria-label="Social and Profile Links">
+                        <!-- Filled dynamically based on profileLinks configuration -->
+                    </div>
+                </div>
+
+                <!-- Hero Graphic Visual / Quantitative Card Preview -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-card-glass">
+                        <div class="card-glass-header">
+                            <div class="card-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="card-glass-title">Portfolio_Risk_Analytics.py</span>
+                        </div>
+                        <div class="card-glass-body">
+                            <div class="code-line"><span class="c-keyword">import</span> numpy <span class="c-keyword">as</span> np</div>
+                            <div class="code-line"><span class="c-keyword">import</span> pandas <span class="c-keyword">as</span> pd</div>
+                            <div class="code-line"><span class="c-keyword">from</span> arch <span class="c-keyword">import</span> arch_model</div>
+                            <div class="code-line"><span class="c-comment"># VaR &amp; Volatility Forecasting</span></div>
+                            <div class="code-line">VaR_95 = np.percentile(returns, 5)</div>
+                            <div class="code-line">ES_99 = returns[returns &lt;= VaR_99].mean()</div>
+                            <div class="code-line">model = arch_model(returns, p=1, q=1)</div>
+                            <div class="code-line">vol_fc = model.fit().forecast(horizon=30)</div>
+                            <div class="code-metric-row">
+                                <div class="metric-pill">
+                                    <span class="m-label">Historical VaR (95%)</span>
+                                    <span class="m-val text-cyan">-1.84%</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="m-label">Expected Shortfall</span>
+                                    <span class="m-val text-teal">-2.72%</span>
+                                </div>
+                                <div class="metric-pill">
+                                    <span class="m-label">GARCH(1,1) Vol</span>
+                                    <span class="m-val text-amber">14.8% ann.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-indicator" aria-hidden="true">
+                <a href="#about" aria-label="Scroll to About section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll to explore</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 2: ABOUT ME
+        ============================================================ -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Background &amp; Philosophy</span>
+                    <h2 class="section-title">Bridging Code, Mathematics &amp; Markets</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Profile Image / Monogram Card -->
+                    <div class="about-image-wrapper">
+                        <div class="about-image-card">
+                            <div class="image-frame">
+                                <img src="images/profile.jpg" alt="Ananya Gourishetty" class="profile-img" id="profileImage" loading="lazy">
+                                <div class="image-fallback" id="profileFallback">
+                                    <div class="fallback-monogram">AG</div>
+                                    <span class="fallback-caption">Ananya Gourishetty</span>
+                                </div>
+                            </div>
+                            <div class="about-badge-card">
+                                <div class="badge-icon-box">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                </div>
+                                <div class="badge-info">
+                                    <span class="badge-title">VIT-AP University</span>
+                                    <span class="badge-desc">B.Tech Computer Science &bull; 2024–2028</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narrative Text -->
+                    <div class="about-narrative">
+                        <h3 class="about-heading">
+                            Synthesizing algorithmic precision with financial risk reasoning.
+                        </h3>
+                        <p class="about-text">
+                            I am a Computer Science undergraduate at <strong>Vellore Institute of Technology &ndash; AP</strong> with a deep passion for the intersection of <strong>computer systems, applied mathematics, statistical modeling, and quantitative finance</strong>.
+                        </p>
+                        <p class="about-text">
+                            My academic and technical trajectory is driven by an analytical mindset: translating complex probability theories, calculus, and financial data into modular, scalable software architectures. From modeling multi-asset volatility with <strong>GARCH</strong> and estimating <strong>Value at Risk (VaR)</strong> and <strong>Expected Shortfall (ES)</strong>, to engineering structured backend database systems in Java and Python, I focus on building tools that are mathematically rigorous and computationally sound.
+                        </p>
+                        <p class="about-text">
+                            Alongside rigorous coursework, I actively engage in faculty-guided quantitative finance research, technical team collaborations (ACM &amp; IEI student chapters), and comprehensive quantitative bootcamp training covering algorithmic trading, portfolio risk management, and derivatives pricing.
+                        </p>
+
+                        <!-- Key Pillars Grid -->
+                        <div class="about-pillars">
+                            <div class="pillar-card">
+                                <div class="pillar-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                </div>
+                                <div class="pillar-content">
+                                    <span class="pillar-title">Computer Science</span>
+                                    <span class="pillar-desc">Algorithms, OOP, DBMS, OS, modular software design.</span>
+                                </div>
+                            </div>
+
+                            <div class="pillar-card">
+                                <div class="pillar-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                </div>
+                                <div class="pillar-content">
+                                    <span class="pillar-title">Quantitative Finance</span>
+                                    <span class="pillar-desc">Risk metrics (VaR/ES), EWMA, GARCH, backtesting.</span>
+                                </div>
+                            </div>
+
+                            <div class="pillar-card">
+                                <div class="pillar-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M16 8l-8 8M8 8l8 8"></path></svg>
+                                </div>
+                                <div class="pillar-content">
+                                    <span class="pillar-title">Mathematics &amp; Stats</span>
+                                    <span class="pillar-desc">Probability distributions, calculus, differential equations.</span>
+                                </div>
+                            </div>
+
+                            <div class="pillar-card">
+                                <div class="pillar-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                                </div>
+                                <div class="pillar-content">
+                                    <span class="pillar-title">Research &amp; Analysis</span>
+                                    <span class="pillar-desc">Faculty-guided literature review &amp; empirical modeling.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Availability Callout -->
+                        <div class="availability-callout">
+                            <span class="avail-indicator"></span>
+                            <span><strong>Availability:</strong> Open for full-time 10&ndash;12 week internships between May and August 2026.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 3: CURRENT FOCUS / INTERESTS
+        ============================================================ -->
+        <section class="section focus-section" id="focus">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Areas of Concentration</span>
+                    <h2 class="section-title">Current Technical Focus</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Key domains supported by ongoing coursework, projects, and quantitative research.
+                    </p>
+                </div>
+
+                <div class="focus-grid">
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">01</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Financial Risk Analytics</h3>
+                        <p class="focus-desc">
+                            Quantifying market and portfolio downside exposure using Historical Simulation, Parametric VaR, Expected Shortfall (CVaR), and Kupiec POF / Christoffersen backtesting.
+                        </p>
+                        <div class="focus-tags">
+                            <span>Value at Risk</span>
+                            <span>Expected Shortfall</span>
+                            <span>Stress Testing</span>
+                        </div>
+                    </div>
+
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">02</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Volatility &amp; Time Series Modeling</h3>
+                        <p class="focus-desc">
+                            Analyzing asset return clustering, fat-tailed distributions, and conditional heteroskedasticity through Exponentially Weighted Moving Average (EWMA), GARCH(1,1), and GJR-GARCH models.
+                        </p>
+                        <div class="focus-tags">
+                            <span>GARCH / GJR-GARCH</span>
+                            <span>EWMA</span>
+                            <span>Volatility Forecasting</span>
+                        </div>
+                    </div>
+
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">03</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Algorithmic Trading &amp; Backtesting</h3>
+                        <p class="focus-desc">
+                            Developing Python-based simulation frameworks using historical price data, moving average crossover signals, and performance evaluation through Sharpe ratio and maximum drawdown.
+                        </p>
+                        <div class="focus-tags">
+                            <span>Signal Generation</span>
+                            <span>Sharpe Ratio</span>
+                            <span>Drawdown Analysis</span>
+                        </div>
+                    </div>
+
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">04</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Statistical &amp; Mathematical Modeling</h3>
+                        <p class="focus-desc">
+                            Applying discrete mathematics, differential equations, calculus, and probability distributions to formulate and test quantitative hypotheses on financial instruments.
+                        </p>
+                        <div class="focus-tags">
+                            <span>Applied Statistics</span>
+                            <span>Probability Theory</span>
+                            <span>Calculus</span>
+                        </div>
+                    </div>
+
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">05</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Data Structures &amp; Backend Engineering</h3>
+                        <p class="focus-desc">
+                            Architecting robust applications in Python and Java with relational SQL databases, implementing clean CRUD operations, transaction handling, and algorithmic problem-solving.
+                        </p>
+                        <div class="focus-tags">
+                            <span>Relational Databases</span>
+                            <span>CRUD &amp; Transactions</span>
+                            <span>OOP Principles</span>
+                        </div>
+                    </div>
+
+                    <div class="focus-card">
+                        <div class="focus-card-header">
+                            <div class="focus-num">06</div>
+                            <div class="focus-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </div>
+                        </div>
+                        <h3 class="focus-title">Data Science &amp; Machine Learning</h3>
+                        <p class="focus-desc">
+                            Leveraging modern Python analytical pipelines (NumPy, Pandas, Plotly, Streamlit) alongside certified foundational knowledge in Oracle Data Science and Agentic AI workflows.
+                        </p>
+                        <div class="focus-tags">
+                            <span>NumPy &amp; Pandas</span>
+                            <span>Streamlit &amp; Plotly</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 4: EXPERIENCE
+        ============================================================ -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Professional &amp; Technical Trajectory</span>
+                    <h2 class="section-title">Experience &amp; Internships</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Practical leadership, technical contributions, and collaborative engineering initiatives.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience 1: Quant Research Internship / Team Lead (Prominent) -->
+                    <div class="timeline-item timeline-featured">
+                        <div class="timeline-marker">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <span class="timeline-badge featured-badge">Ongoing Internship</span>
+                                    <h3 class="timeline-role">Quant Research Intern &mdash; Team Lead</h3>
+                                    <h4 class="timeline-org">Quant Finance Institute (QFI)</h4>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">Jul 2026 &ndash; Sep 2026 (Ongoing)</span>
+                                    <span class="timeline-location">Remote / Institute</span>
+                                </div>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="timeline-summary">
+                                    Selected for an intensive 3-month industry-oriented Quant Research Internship focused on quantitative risk analytics, portfolio risk management, and market risk research.
+                                </p>
+                                <ul class="timeline-bullets">
+                                    <li>Leading a multidisciplinary team in the development of an advanced Python-based equity portfolio risk analytics platform.</li>
+                                    <li>Implementing quantitative risk models including Historical Simulation Value at Risk (VaR), Expected Shortfall (ES), EWMA volatility scaling, GARCH, GJR-GARCH and quantitative backtesting methodologies.</li>
+                                    <li>Developing portfolio risk models, volatility forecasting techniques, stress testing workflows and interactive financial risk dashboards using Python.</li>
+                                    <li>Collaborating with mentors to translate quantitative finance concepts into practical solutions for real-world financial risk assessment.</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Quant Research</span>
+                                    <span>Team Lead</span>
+                                    <span>Portfolio Risk Management</span>
+                                    <span>VaR &amp; ES</span>
+                                    <span>GARCH &amp; EWMA</span>
+                                    <span>Backtesting</span>
+                                    <span>Python</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2: Technical Team Member - ACM -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Technical Team Member</h3>
+                                    <h4 class="timeline-org">ACM Student Chapter &bull; VIT-AP</h4>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">02/2025 &ndash; Present</span>
+                                    <span class="timeline-location">VIT-AP University</span>
+                                </div>
+                            </div>
+                            <div class="timeline-body">
+                                <ul class="timeline-bullets">
+                                    <li>Collaborate with peers on technical initiatives, engineering workshops, and structured algorithmic problem-solving discussions.</li>
+                                    <li>Participate in coding sessions, competitive programming meetups, and campus technical events focused on software fundamentals.</li>
+                                    <li>Contribute to peer learning in data structures, algorithms, and modular software engineering principles.</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Data Structures</span>
+                                    <span>Algorithms</span>
+                                    <span>Technical Peer Collaboration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3: Project & Research Team Member - IEI -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Project &amp; Research Team Member</h3>
+                                    <h4 class="timeline-org">Institution of Engineers (IEI) &bull; VIT-AP</h4>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">Technical Chapter</span>
+                                    <span class="timeline-location">VIT-AP University</span>
+                                </div>
+                            </div>
+                            <div class="timeline-body">
+                                <ul class="timeline-bullets">
+                                    <li>Contributed to collaborative technical discussions, project ideation, and engineering problem-solving sessions.</li>
+                                    <li>Participated in cross-disciplinary engineering project evaluations and student research initiatives.</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Project Ideation</span>
+                                    <span>Technical Discussions</span>
+                                    <span>Engineering Practice</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 4: Secretary & PR Lead - English Literary Association / Data Science Club -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Secretary &amp; PR Lead</h3>
+                                    <h4 class="timeline-org">English Literary Association / Data Science Club &bull; VIT-AP</h4>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">12/2024 &ndash; Present</span>
+                                    <span class="timeline-location">VIT-AP University</span>
+                                </div>
+                            </div>
+                            <div class="timeline-body">
+                                <ul class="timeline-bullets">
+                                    <li>Led cross-functional student teams, coordinated large-scale campus events with 100+ attendees, and managed communication workflows under tight deadlines.</li>
+                                    <li>Strengthened team coordination, public outreach, and event operations, ensuring transparent communication across multiple committees.</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Team Leadership</span>
+                                    <span>Event Management (100+ Participants)</span>
+                                    <span>Public Relations</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 5: Campus Ambassador - VITaura'24 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <span class="marker-dot"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3 class="timeline-role">Campus Ambassador</h3>
+                                    <h4 class="timeline-org">VITaura'24 &bull; VIT-AP University</h4>
+                                </div>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">10/2024</span>
+                                    <span class="timeline-location">VIT-AP University</span>
+                                </div>
+                            </div>
+                            <div class="timeline-body">
+                                <ul class="timeline-bullets">
+                                    <li>Served as a Campus Ambassador for VITaura&rsquo;24, driving outreach campaigns and event promotion for one of the largest campus cultural fests.</li>
+                                    <li>Spearheaded engagement strategies that expanded event awareness and student participation.</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Outreach</span>
+                                    <span>Campaign Promotion</span>
+                                    <span>Student Engagement</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 5: RESEARCH
+        ============================================================ -->
+        <section class="section research-section" id="research">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Academic Rigor &amp; Inquiry</span>
+                    <h2 class="section-title">Faculty-Guided Research</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Rigorous scientific exploration of quantitative methodologies and financial risk modeling.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <div class="research-status-bar">
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span class="status-label">In Progress &bull; Faculty-Guided Undergraduate Research</span>
+                        </div>
+                        <span class="research-field">Quantitative Finance &bull; Applied Mathematics</span>
+                    </div>
+
+                    <div class="research-content">
+                        <h3 class="research-heading">
+                            Empirical Evaluation of Quantitative Risk Methodologies and Volatility Forecasting in Financial Markets
+                        </h3>
+                        
+                        <p class="research-lead">
+                            Investigating market risk measurement techniques through empirical data analysis, statistical modeling, and systematic literature review under university faculty guidance.
+                        </p>
+
+                        <div class="research-grid">
+                            <div class="research-subcard">
+                                <div class="subcard-header">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                                    <h4>Literature Review &amp; Foundations</h4>
+                                </div>
+                                <p>
+                                    Conducting in-depth study of classical and contemporary risk frameworks, examining parametric, non-parametric, and semi-parametric risk estimation approaches across varying market regimes.
+                                </p>
+                            </div>
+
+                            <div class="research-subcard">
+                                <div class="subcard-header">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                    <h4>Quantitative Methodologies</h4>
+                                </div>
+                                <p>
+                                    Formulating statistical methodologies evaluating Value at Risk (VaR), Expected Shortfall (ES), and volatility clustering with EWMA and GARCH-family specifications.
+                                </p>
+                            </div>
+
+                            <div class="research-subcard">
+                                <div class="subcard-header">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                                    <h4>Empirical Backtesting</h4>
+                                </div>
+                                <p>
+                                    Designing backtesting protocols to test model coverage, independence of violations, and statistical adequacy using historical market stress scenarios.
+                                </p>
+                            </div>
+
+                            <div class="research-subcard">
+                                <div class="subcard-header">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                                    <h4>Publication Preparation</h4>
+                                </div>
+                                <p>
+                                    Systematically drafting research findings, comparative benchmarks, and mathematical derivations in preparation for academic manuscript submission.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="research-footer">
+                            <span class="badge-tag">Undergraduate Researcher</span>
+                            <span class="badge-tag">Faculty Guidance</span>
+                            <span class="badge-tag">Statistical Methods</span>
+                            <span class="badge-tag">Financial Modeling</span>
+                            <span class="badge-tag">Work in Progress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 6: FEATURED PROJECTS
+        ============================================================ -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Technical Implementations</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        End-to-end software and analytics architectures built with clean code and mathematical precision.
+                    </p>
+                </div>
+
+                <div class="projects-list">
+                    <!-- FEATURED PROJECT 1: Advanced Equity Portfolio Risk Management -->
+                    <article class="project-card project-card-featured" id="project-risk">
+                        <div class="project-grid">
+                            <div class="project-media">
+                                <div class="project-image-box">
+                                    <img src="images/project-risk.jpg" alt="Advanced Equity Portfolio Risk Management Dashboard" class="project-img" loading="lazy">
+                                    <div class="project-image-fallback">
+                                        <div class="fallback-icon">
+                                            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                                        </div>
+                                        <span>Risk Management Architecture</span>
+                                    </div>
+                                    <span class="project-flag">Flagship Quant Project</span>
+                                </div>
+                            </div>
+
+                            <div class="project-info">
+                                <div class="project-meta-row">
+                                    <span class="project-domain">Quantitative Finance &bull; Risk Analytics</span>
+                                    <span class="project-status">Completed &bull; Python / Streamlit</span>
+                                </div>
+
+                                <h3 class="project-title">Advanced Equity Portfolio Risk Management</h3>
+                                
+                                <p class="project-desc">
+                                    A comprehensive quantitative risk framework built to evaluate multi-asset equity portfolios across statistical distributions, volatility regimes, and extreme market scenarios.
+                                </p>
+
+                                <div class="project-details">
+                                    <h4 class="details-heading">Core Methodologies &amp; Features:</h4>
+                                    <ul class="details-list">
+                                        <li><strong>Value at Risk (VaR) &amp; Expected Shortfall:</strong> Implemented Historical Simulation VaR, Parametric VaR, and tail-loss Expected Shortfall (CVaR) at 95% and 99% confidence levels.</li>
+                                        <li><strong>Volatility Modeling:</strong> Engineered volatility forecasting routines using EWMA (decay factors) and ARCH/GARCH / GJR-GARCH specifications to capture volatility clustering and leverage effects.</li>
+                                        <li><strong>Model Backtesting &amp; Stress Testing:</strong> Built statistical evaluation protocols to benchmark exceptions and assess hypothetical multi-factor stress shocks against benchmark indices.</li>
+                                        <li><strong>Interactive Financial Analytics:</strong> Visualized portfolio return distributions, rolling drawdown series, and risk decomposition using Streamlit and Plotly.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-tech-stack">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">NumPy</span>
+                                    <span class="tech-tag">Pandas</span>
+                                    <span class="tech-tag">GARCH / GJR-GARCH</span>
+                                    <span class="tech-tag">VaR &amp; ES</span>
+                                    <span class="tech-tag">Streamlit</span>
+                                    <span class="tech-tag">Plotly</span>
+                                    <span class="tech-tag">Financial Data Analysis</span>
+                                </div>
+
+                                <!-- Action Buttons: Handled dynamically by script.js -->
+                                <div class="project-actions" id="actions-riskManagement">
+                                    <!-- Dynamic buttons inserted if URLs exist in script.js configuration -->
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FEATURED PROJECT 2: Electronic Shop Management System -->
+                    <article class="project-card" id="project-shop">
+                        <div class="project-grid">
+                            <div class="project-media">
+                                <div class="project-image-box">
+                                    <img src="images/project-shop.jpg" alt="Electronic Shop Management System Interface" class="project-img" loading="lazy">
+                                    <div class="project-image-fallback">
+                                        <div class="fallback-icon">
+                                            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                                        </div>
+                                        <span>Electronic Shop System</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-info">
+                                <div class="project-meta-row">
+                                    <span class="project-domain">Software Engineering &bull; Database Systems</span>
+                                    <span class="project-status">Completed &bull; Python / MySQL</span>
+                                </div>
+
+                                <h3 class="project-title">Electronic Shop Management System</h3>
+
+                                <p class="project-desc">
+                                    A structured backend management application designed to handle product inventory, customer billing workflows, transaction records, and sales tracking with high data consistency.
+                                </p>
+
+                                <div class="project-details">
+                                    <h4 class="details-heading">Core Engineering &amp; Features:</h4>
+                                    <ul class="details-list">
+                                        <li><strong>Relational Database Schema:</strong> Designed normalized relational database tables in MySQL with primary/foreign key constraints and indexing for efficient transaction processing.</li>
+                                        <li><strong>Optimized CRUD Operations:</strong> Implemented comprehensive product, customer, and sales CRUD operations with optimized SQL queries and join operations.</li>
+                                        <li><strong>Modular Application Architecture:</strong> Developed clean backend application logic with modular separation of concerns and robust exception handling.</li>
+                                        <li><strong>Persistent Storage:</strong> Integrated Python application logic with MySQL database drivers for ACID-compliant transaction records.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-tech-stack">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">SQL (Joins &amp; Subqueries)</span>
+                                    <span class="tech-tag">CRUD Architecture</span>
+                                    <span class="tech-tag">OOP</span>
+                                    <span class="tech-tag">Modular Programming</span>
+                                </div>
+
+                                <!-- Action Buttons: Handled dynamically by script.js -->
+                                <div class="project-actions" id="actions-electronicShop">
+                                    <!-- Dynamic buttons inserted if URLs exist in script.js configuration -->
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- FEATURED PROJECT 3: Trading Strategy Simulator (In Progress, from Resume) -->
+                    <article class="project-card" id="project-trading">
+                        <div class="project-grid">
+                            <div class="project-media">
+                                <div class="project-image-box">
+                                    <div class="in-progress-media">
+                                        <div class="sim-pulse"></div>
+                                        <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                        <span class="sim-badge">Algorithm Development</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-info">
+                                <div class="project-meta-row">
+                                    <span class="project-domain">Algorithmic Trading &bull; Simulation</span>
+                                    <span class="project-status status-ongoing">In Progress &bull; Python</span>
+                                </div>
+
+                                <h3 class="project-title">Trading Strategy Simulator</h3>
+
+                                <p class="project-desc">
+                                    An algorithmic trading simulation engine currently under development in Python to backtest intraday and swing trading strategies on historical equity data.
+                                </p>
+
+                                <div class="project-details">
+                                    <h4 class="details-heading">Implementation Scope:</h4>
+                                    <ul class="details-list">
+                                        <li>Developing a simulation engine in Python utilizing historical price time series to evaluate trading rules.</li>
+                                        <li>Implementing moving average crossover and trend-following rules to generate systematic buy and sell signals.</li>
+                                        <li>Computing risk-adjusted metrics including returns, maximum drawdown, and Sharpe ratio for objective strategy comparison.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-tech-stack">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Historical Price Analysis</span>
+                                    <span class="tech-tag">Moving Averages</span>
+                                    <span class="tech-tag">Sharpe Ratio</span>
+                                    <span class="tech-tag">Backtesting</span>
+                                </div>
+
+                                <!-- Action Buttons: Handled dynamically by script.js -->
+                                <div class="project-actions" id="actions-tradingSimulator">
+                                    <!-- Dynamic buttons inserted if URLs exist in script.js configuration -->
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Elegant "More Projects Coming Soon" Card -->
+                    <div class="more-projects-card">
+                        <div class="more-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+                        </div>
+                        <h4 class="more-title">More Projects in Active Development</h4>
+                        <p class="more-desc">
+                            Additional quantitative models, machine learning pipelines, and algorithmic trading simulators are currently being engineered and documented.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 7: SKILLS
+        ============================================================ -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Technical Competencies</span>
+                    <h2 class="section-title">Skills &amp; Expertise</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Structured technical capabilities supported strictly by coursework, projects, and active practice.
+                    </p>
+                </div>
+
+                <div class="skills-categories-grid">
+                    <!-- Category 1: Quantitative Finance -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="cat-icon cat-quant">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            </div>
+                            <h3 class="category-name">Quantitative Finance</h3>
+                        </div>
+                        <ul class="skills-pill-list">
+                            <li>Portfolio Risk Management</li>
+                            <li>Value at Risk (VaR)</li>
+                            <li>Expected Shortfall (ES)</li>
+                            <li>Financial Data Analysis</li>
+                            <li>Statistical Modelling</li>
+                            <li>Probability &amp; Statistics</li>
+                            <li>Volatility Modeling (GARCH / EWMA)</li>
+                            <li>Stress Testing &amp; Backtesting</li>
+                            <li>Algorithmic Trading Fundamentals</li>
+                            <li>Derivatives Pricing Concepts</li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 2: Programming -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="cat-icon cat-prog">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </div>
+                            <h3 class="category-name">Programming</h3>
+                        </div>
+                        <ul class="skills-pill-list">
+                            <li>Python</li>
+                            <li>Java</li>
+                            <li>SQL / MySQL</li>
+                            <li>C</li>
+                            <li>C++ (Basics)</li>
+                            <li>PL/SQL (Basics)</li>
+                            <li>R (Basics)</li>
+                            <li>MATLAB (Basics)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 3: Computer Science Fundamentals -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="cat-icon cat-cs">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                            </div>
+                            <h3 class="category-name">Computer Science</h3>
+                        </div>
+                        <ul class="skills-pill-list">
+                            <li>Data Structures &amp; Algorithms</li>
+                            <li>Design &amp; Analysis of Algorithms</li>
+                            <li>Object-Oriented Programming (OOP)</li>
+                            <li>Database Management Systems (DBMS)</li>
+                            <li>Operating Systems</li>
+                            <li>Computer Networks</li>
+                            <li>Software Engineering (SDLC)</li>
+                            <li>Requirement Analysis</li>
+                        </ul>
+                    </div>
+
+                    <!-- Category 4: Tools & Libraries -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="cat-icon cat-tools">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                            </div>
+                            <h3 class="category-name">Tools &amp; Libraries</h3>
+                        </div>
+                        <ul class="skills-pill-list">
+                            <li>NumPy</li>
+                            <li>Pandas</li>
+                            <li>Streamlit</li>
+                            <li>Plotly</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Jupyter Notebook</li>
+                            <li>VS Code</li>
+                            <li>HTML5 / CSS3</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 8: EDUCATION
+        ============================================================ -->
+        <section class="section education-section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Academic Background</span>
+                    <h2 class="section-title">Education &amp; Coursework</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="education-grid">
+                    <!-- Higher Education Card -->
+                    <div class="edu-card main-edu-card">
+                        <div class="edu-badge">Undergraduate Degree</div>
+                        <div class="edu-header">
+                            <div class="edu-institution">
+                                <h3 class="edu-degree">Bachelor of Technology in Computer Science and Engineering (Core)</h3>
+                                <h4 class="edu-school">Vellore Institute of Technology &ndash; AP (VIT-AP University)</h4>
+                            </div>
+                            <div class="edu-dates">
+                                <span class="date-tag">2024 &ndash; 2028 (Expected Aug 2028)</span>
+                                <span class="cgpa-tag">CGPA: <strong>8.59 / 10</strong></span>
+                            </div>
+                        </div>
+
+                        <!-- Relevant Coursework Breakdown -->
+                        <div class="coursework-container">
+                            <h4 class="coursework-title">Relevant Academic Coursework:</h4>
+                            <div class="coursework-subgrid">
+                                <div class="coursework-group">
+                                    <span class="cw-cat">Mathematics &amp; Statistics</span>
+                                    <ul class="cw-list">
+                                        <li>Calculus &amp; Differential Equations</li>
+                                        <li>Discrete Mathematics</li>
+                                        <li>Applied Statistics &amp; Probability</li>
+                                    </ul>
+                                </div>
+                                <div class="coursework-group">
+                                    <span class="cw-cat">Computer Science</span>
+                                    <ul class="cw-list">
+                                        <li>Data Structures &amp; Algorithms</li>
+                                        <li>Database Management Systems (DBMS)</li>
+                                        <li>Computer Organization &amp; Software Engineering</li>
+                                    </ul>
+                                </div>
+                                <div class="coursework-group">
+                                    <span class="cw-cat">Aptitude &amp; Analytical Problem Solving</span>
+                                    <ul class="cw-list">
+                                        <li>STS (Quantitative Problem Solving &amp; Logic)</li>
+                                        <li>Artificial Intelligence &amp; Machine Learning</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Education Card -->
+                    <div class="edu-card secondary-edu-card">
+                        <div class="edu-badge secondary-badge">High School</div>
+                        <div class="edu-header">
+                            <div class="edu-institution">
+                                <h3 class="edu-degree">Class XII &amp; Class X</h3>
+                                <h4 class="edu-school">The Orbis School, Pune</h4>
+                            </div>
+                            <div class="edu-dates">
+                                <span class="grade-pill">Class XII: <strong>80%</strong></span>
+                                <span class="grade-pill">Class X: <strong>92%</strong></span>
+                            </div>
+                        </div>
+                        <div class="edu-achievements">
+                            <h4 class="achieve-title">Recognitions &amp; Competitions:</h4>
+                            <ul class="achieve-list">
+                                <li>Secured <strong>1st rank</strong> in school in the International Artificial Intelligence Olympiad.</li>
+                                <li>Ranked <strong>4th</strong> in school in Times of India Student of the Year.</li>
+                                <li>Achieved medals in SOF Olympiads across Science, Mathematics, and English at national level.</li>
+                                <li>Participated in All India Talent Search Examination and National Youth Parliament.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 9: PROFESSIONAL DEVELOPMENT / BOOTCAMP
+        ============================================================ -->
+        <section class="section development-section" id="development">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Specialized Training</span>
+                    <h2 class="section-title">Quantitative Finance Bootcamp</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        Rigorous industry-aligned immersion covering modern quantitative analysis, algorithmic execution, and financial modeling.
+                    </p>
+                </div>
+
+                <div class="bootcamp-card">
+                    <div class="bootcamp-overview">
+                        <div class="bootcamp-header">
+                            <div class="bootcamp-title-box">
+                                <span class="bootcamp-pill">Intensive Curriculum</span>
+                                <h3 class="bootcamp-heading">Quantitative Finance &amp; Financial Engineering Bootcamp</h3>
+                                <p class="bootcamp-org">Quant Finance Institute</p>
+                            </div>
+                            <div class="bootcamp-stats">
+                                <div class="stat-box">
+                                    <span class="stat-number">8</span>
+                                    <span class="stat-label">Industry-Oriented Projects</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="bootcamp-summary">
+                            Completed structured training focused on practical quantitative research, mathematical modeling, and computational finance methodologies across capital markets.
+                        </p>
+
+                        <!-- Key Bootcamp Coverage Areas -->
+                        <div class="bootcamp-modules-grid">
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Quantitative Research</span>
+                                    <span class="module-desc">Hypothesis formulation, data cleaning, and empirical factor testing.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Algorithmic Trading</span>
+                                    <span class="module-desc">Strategy execution logic, rule formulation, and signal generation.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Portfolio Management</span>
+                                    <span class="module-desc">Asset allocation, risk-return optimization, and performance attribution.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Market Risk</span>
+                                    <span class="module-desc">Tail risk measurement (VaR/ES), EWMA, and stress scenario testing.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Fixed Income</span>
+                                    <span class="module-desc">Yield curve dynamics, duration, convexity, and bond valuation.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Derivatives Pricing</span>
+                                    <span class="module-desc">Option Greeks, Black-Scholes formulation, and risk-neutral valuation.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Machine Learning for Finance</span>
+                                    <span class="module-desc">Time series forecasting, pattern classification, and feature engineering.</span>
+                                </div>
+                            </div>
+
+                            <div class="module-item">
+                                <span class="module-icon">&bull;</span>
+                                <div class="module-text">
+                                    <span class="module-title">Practical Project Execution</span>
+                                    <span class="module-desc">Applied eight end-to-end projects implementing real-world financial data.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 10: CERTIFICATIONS
+        ============================================================ -->
+        <section class="section certifications-section" id="certifications">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Verified Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1: Oracle Data Science Professional -->
+                    <div class="cert-card">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        </div>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Oracle</span>
+                            <h3 class="cert-title">Oracle Data Science Professional</h3>
+                            <p class="cert-desc">
+                                Verified proficiency in data science pipelines, statistical analysis, model development, and enterprise data workflows.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: Building Agents with Agentic AI – IBM -->
+                    <div class="cert-card">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5h-2v-2h2zm0-4.5h-2V7h2z"></path></svg>
+                        </div>
+                        <div class="cert-body">
+                            <span class="cert-issuer">IBM Career Education Program</span>
+                            <h3 class="cert-title">Building Agents with Agentic AI</h3>
+                            <p class="cert-desc">
+                                Foundational engineering of autonomous AI agent architectures, workflow orchestration, and generative reasoning systems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: Algorithmic Trading using Python – Udemy (In Progress) -->
+                    <div class="cert-card cert-in-progress">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div class="cert-body">
+                            <div class="cert-badge-row">
+                                <span class="cert-issuer">Udemy</span>
+                                <span class="progress-badge">In Progress</span>
+                            </div>
+                            <h3 class="cert-title">Algorithmic Trading using Python</h3>
+                            <p class="cert-desc">
+                                Active study of algorithmic strategy formulation, automated order execution logic, and statistical quantitative finance models.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4: Vectr Internship / Code4Change -->
+                    <div class="cert-card">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Code4Change &bull; Wadhwani Foundation</span>
+                            <h3 class="cert-title">Vectr Internship &amp; Hackathon</h3>
+                            <p class="cert-desc">
+                                Collaborative technology hackathon and project development addressing social impact engineering challenges.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5: AI Tools Workshop – Polyverse (MATLAB) -->
+                    <div class="cert-card">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                        </div>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Polyverse &bull; MATLAB</span>
+                            <h3 class="cert-title">AI Tools Workshop</h3>
+                            <p class="cert-desc">
+                                Practical workshop focusing on computational modeling, numerical simulation, and machine learning utilities using MATLAB.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 11: LEADERSHIP & CAMPUS INVOLVEMENT
+        ============================================================ -->
+        <section class="section leadership-section" id="leadership">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Impact &amp; Initiative</span>
+                    <h2 class="section-title">Leadership &amp; Involvement</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="leadership-grid">
+                    <div class="lead-card">
+                        <div class="lead-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <div class="lead-content">
+                            <span class="lead-role">Team Lead</span>
+                            <h3 class="lead-org">Quant Finance Institute</h3>
+                            <p class="lead-desc">
+                                Steered peer groups through quantitative research discussions, structured project deadlines, and analytical methodologies across 8 complex financial projects.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lead-card">
+                        <div class="lead-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <div class="lead-content">
+                            <span class="lead-role">Campus Ambassador</span>
+                            <h3 class="lead-org">VITaura &bull; VIT-AP University</h3>
+                            <p class="lead-desc">
+                                Championed student outreach, event coordination, and strategic communication campaigns for VIT-AP's flagship annual cultural festival.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lead-card">
+                        <div class="lead-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        </div>
+                        <div class="lead-content">
+                            <span class="lead-role">Vice President / Secretary &amp; PR Lead</span>
+                            <h3 class="lead-org">English Literary Association / Data Science Club</h3>
+                            <p class="lead-desc">
+                                Orchestrated campus events with 100+ attendees, coordinating across multiple cross-functional student teams and managing active communications.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lead-card">
+                        <div class="lead-icon-box">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <div class="lead-content">
+                            <span class="lead-role">Technical Team &amp; Research Member</span>
+                            <h3 class="lead-org">ACM &amp; Institution of Engineers (IEI)</h3>
+                            <p class="lead-desc">
+                                Actively participate in coding initiatives, algorithmic review sessions, and collaborative technical brainstorming within student engineering chapters.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 12: CONTACT
+        ============================================================ -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-category">Get In Touch</span>
+                    <h2 class="section-title">Let&rsquo;s Build Something Meaningful</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">
+                        I am actively exploring Summer 2026 internship opportunities across Software Engineering, Quantitative Trading, and Financial Risk Analytics.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Contact Details & Direct Links -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-card-title">Contact &amp; Connect</h3>
+                        <p class="contact-card-text">
+                            Whether you represent a quantitative trading firm, engineering team, research lab, or simply want to connect on financial modeling and computer science, my inbox is open.
+                        </p>
+
+                        <!-- Dynamic Contact Link Items -->
+                        <div class="contact-items-list" id="contactItemsList">
+                            <!-- Populated dynamically based on profileLinks configuration in script.js -->
+                        </div>
+
+                        <!-- Resume Download Callout -->
+                        <div class="contact-resume-box" id="contactResumeBox">
+                            <div class="resume-box-text">
+                                <span class="box-title">Curriculum Vitae</span>
+                                <span class="box-desc">Updated with academic coursework, research, and technical projects.</span>
+                            </div>
+                            <a href="assets/Ananya_Gourishetty_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="contactResumeBtn">
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Static Fast Email Launcher -->
+                    <div class="contact-form-card">
+                        <h3 class="contact-card-title">Send a Direct Message</h3>
+                        <p class="form-helper-text">
+                            This static interface prepares a pre-filled email directly in your default mail client.
+                        </p>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="formName" class="form-label">Your Name</label>
+                                <input type="text" id="formName" class="form-input" placeholder="e.g. Dr. Alex Smith / Recruiter" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formSubject" class="form-label">Subject</label>
+                                <input type="text" id="formSubject" class="form-input" placeholder="e.g. Summer 2026 Internship Opportunity / Quant Research" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formMessage" class="form-label">Message</label>
+                                <textarea id="formMessage" rows="4" class="form-textarea" placeholder="Hello Ananya, I reviewed your portfolio..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                <span>Compose Email</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="brand-monogram">AG</span>
+                    <span class="brand-text">Ananya Gourishetty</span>
+                </div>
+                <p class="footer-tagline">
+                    Computer Science &times; Quantitative Finance &times; Data Science
+                </p>
+                <div class="footer-back-to-top">
+                    <a href="#hero" class="back-to-top-btn" aria-label="Back to top of page">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        <span>Back to Top</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">
+                    &copy; <span id="currentYear"></span> Ananya Gourishetty. Built for Amazon S3 Static Website Hosting.
+                </p>
+                <p class="footer-note">
+                    All personal and academic information strictly verified against resume source of truth.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
